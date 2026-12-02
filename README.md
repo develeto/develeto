@@ -5,8 +5,8 @@
 Construyo sistemas que van a producción. Diseño la arquitectura, lidero el equipo y hago el deploy.
 7+ años en AWS, serverless y SaaS multitenant para empresas en Colombia, México, USA y España.
 
-Fundador de **Varix** — Product Engineering Studio · *Build from core. Ship to scale.*
-Construyendo **[KOMA](https://koma-delivery.vercel.app)** — plataforma gastronómica hiperlocal para municipios pequeños.
+CTO && Cofundador Mokaná Dev
+**[MOKANA DEV](https://mokanadev.com/)** — Creamos software que convierte ideas en realidad.
 
 ---
 
@@ -76,8 +76,8 @@ Construyendo **[KOMA](https://koma-delivery.vercel.app)** — plataforma gastron
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| **[KOMA](https://koma-delivery.vercel.app)** | Plataforma gastronómica hiperlocal B2B2C multitenant | Next.js · Supabase · PostgreSQL |
-| **QAL-Suite** | ERP SaaS modular multitenant — en producción activa | Next.js · AWS · Turborepo · Terraform |
+| **[Arribo](https://arribo.tech)** | una plataforma de IA para agencias de aduanas en Colombia que lee facturas, clasifica mercancía, pre-arma la declaración de importación y la DAV, y deja un expediente de **debida diligencia** por cada decisión.
+| **[Comarico](https://comarico.app)** | Plataforma gastronómica hiperlocal B2B2C multitenant 
 
 ---
 
@@ -112,13 +112,13 @@ TDD · Clean Architecture · CI/CD · Infrastructure as Code
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@develeto)
 [![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://tiktok.com/@develeto)
 
-📩 **jesusvarelamiranda@gmail.com**
+📩 **jesusmvarelamiranda@gmail.com**
 
 </div>
 
 ---
 
-## Develeto — Código, verbena y vacile 🎵
+## Develeto — Código y Vacile!
 
 <div align="center">
 
@@ -127,7 +127,6 @@ TDD · Clean Architecture · CI/CD · Infrastructure as Code
 **Dev + Coleto.** Enseño programación desde la autenticidad costeña.  
 Sin estereotipos. Con criterio técnico real. Desde Malambo para el mundo.
 
-[![YouTube](https://img.shields.io/badge/Suscríbete-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@develeto)
 [![TikTok](https://img.shields.io/badge/Sígueme-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://tiktok.com/@develeto)
 
 </div>
