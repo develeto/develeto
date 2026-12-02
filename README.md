@@ -74,8 +74,8 @@ CTO && Cofundador Mokaná Dev
 
 ## Proyectos activos
 
-| Proyecto | Descripción | Stack |
-|---|---|---|
+| Proyecto | Descripción |
+|---|---|
 | **[Arribo](https://arribo.tech)** | una plataforma de IA para agencias de aduanas en Colombia que lee facturas, clasifica mercancía, pre-arma la declaración de importación y la DAV, y deja un expediente de **debida diligencia** por cada decisión.
 | **[Comarico](https://comarico.app)** | Plataforma gastronómica hiperlocal B2B2C multitenant 
 
